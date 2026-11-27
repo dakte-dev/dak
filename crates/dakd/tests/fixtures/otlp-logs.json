@@ -1,0 +1,30 @@
+{
+  "_fuente": "documentacion",
+  "resourceLogs": [{
+    "resource": {"attributes": []},
+    "scopeLogs": [{
+      "logRecords": [
+        {"timeUnixNano": "3000000000", "body": {"stringValue": "claude_code.api_request"},
+         "attributes": [
+           {"key": "event.name", "value": {"stringValue": "api_request"}},
+           {"key": "session.id", "value": {"stringValue": "sesion-otlp-0004"}},
+           {"key": "agent.name", "value": {"stringValue": "Explore"}},
+           {"key": "cost_usd", "value": {"doubleValue": 0.0123}},
+           {"key": "input_tokens", "value": {"intValue": "100"}}
+         ]},
+        {"timeUnixNano": "3000000001", "body": {"stringValue": "claude_code.api_request"},
+         "attributes": [
+           {"key": "event.name", "value": {"stringValue": "api_request"}},
+           {"key": "session.id", "value": {"stringValue": "sesion-otlp-0004"}},
+           {"key": "cost_usd", "value": {"stringValue": "0.5"}}
+         ]},
+        {"timeUnixNano": "3000000002", "body": {"stringValue": "claude_code.user_prompt"},
+         "attributes": [
+           {"key": "event.name", "value": {"stringValue": "user_prompt"}},
+           {"key": "session.id", "value": {"stringValue": "sesion-otlp-0004"}},
+           {"key": "prompt_length", "value": {"intValue": "9"}}
+         ]}
+      ]
+    }]
+  }]
+}

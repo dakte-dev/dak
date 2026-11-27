@@ -1,0 +1,9 @@
+{"version": 1, "proyectos": [
+  {"slug": "proyecto-a", "nombre": "Proyecto A", "workspace": "/home/u/proyecto-a", "repos": ["/home/u/proyecto-a/web"],
+   "conteos": {"abiertas": 3},
+   "esperando": [{"id": "T-1", "dias_sin_cambio": 2, "pedido_por": "x"}, {"id": "T-2", "dias_sin_cambio": 9, "pedido_por": "y"}],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [{"texto": "revisar", "nivel": "urgente", "fecha": "2026-11-23"}, {"texto": "nota", "nivel": "info", "fecha": null}]},
+  {"slug": "proyecto-b", "nombre": "Proyecto B", "workspace": null, "repos": [],
+   "conteos": {}, "esperando": [], "ultimo_cierre": null}
+]}

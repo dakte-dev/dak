@@ -1,0 +1,20 @@
+{
+  "_fuente": "documentacion",
+  "resourceMetrics": [{
+    "resource": {"attributes": []},
+    "scopeMetrics": [{
+      "metrics": [{
+        "name": "claude_code.token.usage",
+        "unit": "tokens",
+        "sum": {
+          "aggregationTemporality": 2,
+          "isMonotonic": true,
+          "dataPoints": [
+            {"attributes": [{"key": "session.id", "value": {"stringValue": "sesion-otlp-0001"}}, {"key": "type", "value": {"stringValue": "input"}}],
+             "timeUnixNano": "3000000000", "asInt": "1200"}
+          ]
+        }
+      }]
+    }]
+  }]
+}

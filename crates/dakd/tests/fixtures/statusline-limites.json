@@ -1,0 +1,26 @@
+{
+  "_fuente": "documentacion",
+  "cwd": "/ruta/de/prueba",
+  "session_id": "sesion-limites-0003",
+  "model": { "id": "modelo-de-prueba", "display_name": "Opus" },
+  "workspace": { "current_dir": "/ruta/de/prueba", "project_dir": "/ruta/de/prueba" },
+  "version": "0.0.0",
+  "cost": { "total_cost_usd": 1.5, "total_duration_ms": 900000 },
+  "context_window": {
+    "total_input_tokens": 90000,
+    "total_output_tokens": 2000,
+    "context_window_size": 200000,
+    "used_percentage": 45.5,
+    "remaining_percentage": 54.5,
+    "current_usage": {
+      "input_tokens": 10000,
+      "output_tokens": 2000,
+      "cache_creation_input_tokens": 30000,
+      "cache_read_input_tokens": 50000
+    }
+  },
+  "rate_limits": {
+    "five_hour": { "used_percentage": 23.5, "resets_at": 1738425600 },
+    "seven_day": { "used_percentage": 41.2, "resets_at": 1738857600 }
+  }
+}

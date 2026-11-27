@@ -1,0 +1,21 @@
+{
+  "_fuente": "documentacion",
+  "resourceMetrics": [{
+    "resource": {"attributes": [{"key": "session.id", "value": {"intValue": "12345"}}]},
+    "scopeMetrics": [{
+      "metrics": [{
+        "name": "claude_code.cost.usage",
+        "gauge": {
+          "dataPoints": [
+            {"attributes": [{"key": "agent.name", "stringValue": "Explore"}],
+             "timeUnixNano": 2000000000, "asInt": "2"},
+            {"attributes": [{"key": "agent.name", "value": {"stringValue": "Plan"}}],
+             "timeUnixNano": "2000000000", "doubleValue": 0.25},
+            {"attributes": [{"key": "agent.name", "value": {"stringValue": "Review"}}],
+             "timeUnixNano": "2000000000", "intValue": 3}
+          ]
+        }
+      }]
+    }]
+  }]
+}

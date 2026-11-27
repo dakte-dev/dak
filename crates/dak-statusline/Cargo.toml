@@ -1,0 +1,10 @@
+[package]
+name = "dak-statusline"
+version = "0.1.0"
+edition = "2021"
+description = "Línea de estado de Claude Code que reenvía a Dak lo que recibe"
+license = "MIT"
+repository = "https://github.com/dakte-dev/dak"
+
+[dependencies]
+dakd = { path = "../dakd" }

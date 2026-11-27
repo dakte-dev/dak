@@ -1,0 +1,5 @@
+[
+  {"pid": 1001, "cwd": "/home/u/proyecto-a", "kind": "interactive", "sessionId": "sesion-a1", "name": "principal", "status": "busy", "startedAt": 1760000000000},
+  {"pid": 1002, "cwd": "/home/u/proyecto-b", "kind": "interactive", "sessionId": "sesion-b1", "name": null, "status": "idle", "startedAt": 1760000100000},
+  {"pid": 1003, "cwd": "/home/u/proyecto-b", "kind": "background", "sessionId": "sesion-b2", "name": "tarea", "status": "busy", "startedAt": 1760000200000}
+]

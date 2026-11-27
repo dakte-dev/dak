@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "tarjetas": [
+  {"id": "T-1", "proyecto": "esp-0", "titulo": "Preparar el contrato", "estado": "pendiente", "dias_sin_cambio": 3, "pedido_por": "esp-1"},
+  {"id": "T-2", "proyecto": "esp-0", "titulo": "Revisar el diseño", "estado": "esperando", "dias_sin_cambio": 1, "pedido_por": "esp-2"},
+  {"id": "T-3", "proyecto": "esp-0", "titulo": "Ya cerrada", "estado": "hecho", "dias_sin_cambio": 5, "pedido_por": "esp-1"},
+  {"id": "T-4", "proyecto": "esp-0", "titulo": "Descartada", "estado": "descartada", "dias_sin_cambio": 5, "pedido_por": "esp-1"},
+  {"id": "T-5", "proyecto": "esp-0", "titulo": "Tarjeta propia", "estado": "pendiente", "dias_sin_cambio": 0, "pedido_por": null},
+  {"id": "T-6", "proyecto": "esp-3", "titulo": "Pedido a otro proyecto", "estado": "pendiente", "dias_sin_cambio": null, "pedido_por": "esp-0"},
+  {"id": "T-7", "proyecto": "esp-3", "titulo": "A si misma", "estado": "pendiente", "dias_sin_cambio": 2, "pedido_por": "esp-3"}
+ ],
+ "errores": []
+}

@@ -1,0 +1,1 @@
+{"_fuente": "documentacion", "session_id": "sesion-hook-0001", "transcript_path": "/ruta/de/prueba/.claude/projects/x/sesion-hook-0001.jsonl", "cwd": "/ruta/de/prueba", "permission_mode": "default", "hook_event_name": "PostToolUse", "tool_name": "Read", "tool_input": {"file_path": "/ruta/de/prueba/a.txt"}, "tool_response": {"ok": true}, "tool_use_id": "toolu_03"}

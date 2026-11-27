@@ -1,0 +1,48 @@
+{
+  "_fuente": "documentacion",
+  "resourceMetrics": [
+    {
+      "resource": {"attributes": [
+        {"key": "service.name", "value": {"stringValue": "claude-code"}},
+        {"key": "session.id", "value": {"stringValue": "sesion-otlp-0002"}},
+        {"key": "user.email", "value": {"stringValue": "correo@ejemplo.invalid"}}
+      ]},
+      "scopeMetrics": [{
+        "scope": {"name": "com.anthropic.claude_code", "version": "2.1.0"},
+        "metrics": [{
+          "name": "claude_code.cost.usage",
+          "unit": "USD",
+          "sum": {
+            "aggregationTemporality": 2,
+            "isMonotonic": true,
+            "dataPoints": [
+              {"attributes": [{"key": "agent.name", "value": {"stringValue": "Plan"}}, {"key": "model", "value": {"stringValue": "claude-sonnet-5"}}],
+               "startTimeUnixNano": "1000000000", "timeUnixNano": "2000000000", "asDouble": 0.5}
+            ]
+          }
+        }]
+      }]
+    },
+    {
+      "resource": {"attributes": []},
+      "scopeMetrics": [{
+        "metrics": [{
+          "name": "claude_code.cost.usage",
+          "unit": "USD",
+          "sum": {
+            "aggregationTemporality": 2,
+            "isMonotonic": true,
+            "dataPoints": [
+              {"attributes": [{"key": "session.id", "value": {"stringValue": "sesion-otlp-0001"}}, {"key": "model", "value": {"stringValue": "claude-sonnet-5"}}],
+               "startTimeUnixNano": "1000000000", "timeUnixNano": "3000000000", "asDouble": 0.05},
+              {"attributes": [{"key": "session.id", "value": {"stringValue": "sesion-otlp-0001"}}, {"key": "model", "value": {"stringValue": "claude-sonnet-5"}}],
+               "startTimeUnixNano": "1000000000", "timeUnixNano": "2000000000", "asDouble": 0.02},
+              {"attributes": [{"key": "session.id", "value": {"stringValue": "sesion-otlp-0001"}}, {"key": "agent.name", "value": {"stringValue": "Explore"}}, {"key": "model", "value": {"stringValue": "claude-sonnet-5"}}],
+               "startTimeUnixNano": "1000000000", "timeUnixNano": "3000000000", "asDouble": 0.03}
+            ]
+          }
+        }]
+      }]
+    }
+  ]
+}

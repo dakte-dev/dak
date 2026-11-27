@@ -1,0 +1,22 @@
+{
+  "_fuente": "documentacion",
+  "resourceMetrics": [{
+    "resource": {"attributes": []},
+    "scopeMetrics": [{
+      "metrics": [{
+        "name": "claude_code.cost.usage",
+        "unit": "USD",
+        "sum": {
+          "aggregationTemporality": 1,
+          "isMonotonic": true,
+          "dataPoints": [
+            {"attributes": [{"key": "session.id", "value": {"stringValue": "sesion-otlp-0003"}}, {"key": "agent.name", "value": {"stringValue": "Explore"}}],
+             "timeUnixNano": "2000000000", "asDouble": 0.01},
+            {"attributes": [{"key": "session.id", "value": {"stringValue": "sesion-otlp-0003"}}, {"key": "agent.name", "value": {"stringValue": "Explore"}}],
+             "timeUnixNano": "3000000000", "asDouble": 0.02}
+          ]
+        }
+      }]
+    }]
+  }]
+}

@@ -1,0 +1,13 @@
+[package]
+name = "dak-proto"
+version = "0.1.0"
+edition = "2021"
+description = "Tipos del estado que publica el demonio de Dak"
+license = "MIT"
+repository = "https://github.com/dakte-dev/dak"
+
+[dependencies]
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

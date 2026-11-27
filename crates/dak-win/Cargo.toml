@@ -1,0 +1,37 @@
+[package]
+name = "dak-win"
+version = "0.1.0"
+edition = "2021"
+description = "Ventana de Dak para Windows (GPUI + alacritty_terminal)"
+license = "MIT"
+repository = "https://github.com/dakte-dev/dak"
+build = "build.rs"
+
+[features]
+default = []
+# Usa el logotipo de Claude (recursos/claude.svg) para las sesiones de Claude. Es proyecto de Anthropic y no se
+# distribuye con Dak: la característica solo compila si pones tú ese archivo. Sin ella se usa el icono de agente
+# genérico. `DAK_CARACTERISTICAS=icono-claude scripts/instalar.sh` la activa.
+icono-claude = []
+
+[dependencies]
+dak-trama = { path = "../dak-trama" }
+serde_json.workspace = true
+dak-proto = { path = "../dak-proto" }
+async-channel = "2"
+# Sin dependencias de plataforma: las pruebas de seleccion y busqueda corren tambien en Linux.
+alacritty_terminal = "=0.26.0"
+image.workspace = true
+syntect.workspace = true
+
+# Solo en Windows: en WSL/Linux el crate compila a un `main` vacío y `cargo test --workspace`
+# sigue funcionando sin bajar GPUI.
+[target.'cfg(windows)'.dependencies]
+gpui-pre = "=0.3.14"
+gpui-pre-platform = "=0.3.14"
+# La misma versión que usa GPUI (ya está en Cargo.lock): ShellExecuteW con el verbo `explore`.
+windows = { version = "=0.62.2", features = ["Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+# Solo en Windows: icono del exe como recurso (rc.exe del SDK de Windows).
+[target.'cfg(windows)'.build-dependencies]
+embed-resource = "3"

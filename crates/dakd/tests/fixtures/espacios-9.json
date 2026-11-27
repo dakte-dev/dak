@@ -1,0 +1,203 @@
+{
+ "version": 1,
+ "proyectos": [
+  {
+   "slug": "esp-0",
+   "nombre": "Espacio 0",
+   "workspace": "/home/u/esp-0",
+   "repos": [
+    "/home/u/esp-0/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 0
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-1",
+   "nombre": "Espacio 1",
+   "workspace": "/home/u/esp-1",
+   "repos": [
+    "/home/u/esp-1/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 1
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-2",
+   "nombre": "Espacio 2",
+   "workspace": "/home/u/esp-2",
+   "repos": [
+    "/home/u/esp-2/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 2
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-3",
+   "nombre": "Espacio 3",
+   "workspace": "/home/u/esp-3",
+   "repos": [
+    "/home/u/esp-3/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 3
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-4",
+   "nombre": "Espacio 4",
+   "workspace": "/home/u/esp-4",
+   "repos": [
+    "/home/u/esp-4/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 4
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-5",
+   "nombre": "Espacio 5",
+   "workspace": "/home/u/esp-5",
+   "repos": [
+    "/home/u/esp-5/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 5
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-6",
+   "nombre": "Espacio 6",
+   "workspace": "/home/u/esp-6",
+   "repos": [
+    "/home/u/esp-6/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 6
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-7",
+   "nombre": "Espacio 7",
+   "workspace": "/home/u/esp-7",
+   "repos": [
+    "/home/u/esp-7/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 7
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  },
+  {
+   "slug": "esp-8",
+   "nombre": "Espacio 8",
+   "workspace": "/home/u/esp-8",
+   "repos": [
+    "/home/u/esp-8/web"
+   ],
+   "esperando": [
+    {
+     "id": "T-1",
+     "dias_sin_cambio": 8
+    }
+   ],
+   "ultimo_cierre": "2026-11-20",
+   "avisos": [
+    {
+     "texto": "nota",
+     "nivel": "info",
+     "fecha": null
+    }
+   ]
+  }
+ ]
+}

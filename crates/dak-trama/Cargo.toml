@@ -1,0 +1,12 @@
+[package]
+name = "dak-trama"
+version = "0.1.0"
+edition = "2021"
+description = "Protocolo binario entre la ventana de Dak y su demonio"
+license = "MIT"
+repository = "https://github.com/dakte-dev/dak"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+

@@ -1,0 +1,17 @@
+{
+  "_fuente": "documentacion",
+  "cwd": "/ruta/de/prueba",
+  "session_id": "sesion-inicio-0001",
+  "model": { "id": "modelo-de-prueba", "display_name": "Opus" },
+  "workspace": { "current_dir": "/ruta/de/prueba", "project_dir": "/ruta/de/prueba" },
+  "version": "0.0.0",
+  "cost": { "total_cost_usd": 0, "total_duration_ms": 10 },
+  "context_window": {
+    "total_input_tokens": 0,
+    "total_output_tokens": 0,
+    "context_window_size": 200000,
+    "used_percentage": null,
+    "remaining_percentage": null,
+    "current_usage": null
+  }
+}

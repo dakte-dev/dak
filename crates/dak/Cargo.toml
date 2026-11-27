@@ -1,0 +1,16 @@
+[package]
+name = "dak"
+version = "0.1.0"
+edition = "2021"
+description = "Línea de órdenes de Dak: abre la ventana, instala los ajustes de Claude Code y gestiona proyectos"
+license = "MIT"
+repository = "https://github.com/dakte-dev/dak"
+
+[dependencies]
+dak-proto = { path = "../dak-proto" }
+dakd = { path = "../dakd" }
+dak-trama = { path = "../dak-trama" }
+libc.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+serde_json.workspace = true

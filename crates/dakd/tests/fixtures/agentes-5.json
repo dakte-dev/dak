@@ -1,0 +1,42 @@
+[
+ {
+  "pid": 2000,
+  "cwd": "/home/u/esp-0",
+  "kind": "interactive",
+  "sessionId": "ses-0",
+  "name": "s0",
+  "status": "idle"
+ },
+ {
+  "pid": 2001,
+  "cwd": "/home/u/esp-1",
+  "kind": "interactive",
+  "sessionId": "ses-1",
+  "name": "s1",
+  "status": "busy"
+ },
+ {
+  "pid": 2002,
+  "cwd": "/home/u/esp-2",
+  "kind": "interactive",
+  "sessionId": "ses-2",
+  "name": "s2",
+  "status": "idle"
+ },
+ {
+  "pid": 2003,
+  "cwd": "/home/u/esp-3",
+  "kind": "interactive",
+  "sessionId": "ses-3",
+  "name": "s3",
+  "status": "busy"
+ },
+ {
+  "pid": 2004,
+  "cwd": "/home/u/esp-4",
+  "kind": "interactive",
+  "sessionId": "ses-4",
+  "name": "s4",
+  "status": "idle"
+ }
+]
